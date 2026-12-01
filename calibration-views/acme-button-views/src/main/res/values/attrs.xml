@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      The attributes a layout author writes.
+
+      The other half of the interface: these are reachable from XML, and the
+      Kotlin properties beside them are the same values reached from code.
+    -->
+    <declare-styleable name="Button">
+        <attr name="variant" format="enum">
+            <enum name="primary" value="0" />
+            <enum name="secondary" value="1" />
+            <enum name="ghost" value="2" />
+        </attr>
+        <attr name="disabled" format="boolean" />
+        <attr name="loading" format="boolean" />
+        <attr name="label" format="string" />
+    </declare-styleable>
+</resources>

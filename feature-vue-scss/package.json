@@ -1,0 +1,20 @@
+{
+  "name": "@fixture/feature-vue-scss",
+  "version": "1.1.0",
+  "description": "The Acme design system callout, whose styles are written in SCSS.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "module": "./src/index.ts",
+  "sideEffects": false,
+  "repository": {
+    "url": "https://github.com/acme/design-system",
+    "directory": "packages/callout-vue"
+  },
+  "peerDependencies": {
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "sass": "^1.80.0",
+    "vitest": "^3.0.0"
+  }
+}

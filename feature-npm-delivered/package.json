@@ -1,0 +1,21 @@
+{
+  "name": "@fixture/feature-npm-delivered",
+  "version": "1.0.0",
+  "description": "Two Acme gauges, in a package that lists more than its components deliver.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "module": "./src/index.ts",
+  "sideEffects": false,
+  "repository": {
+    "url": "https://github.com/acme/gauges"
+  },
+  "dependencies": {
+    "tiny-format": "^1.0.0",
+    "heavy-tooling": "^2.0.0",
+    "type-shapes": "^1.0.0",
+    "absent-helper": "^1.0.0"
+  },
+  "peerDependencies": {
+    "react": "^19"
+  }
+}

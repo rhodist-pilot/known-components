@@ -1,0 +1,25 @@
+{
+  "name": "@fixture/feature-npm-peers",
+  "version": "1.2.0",
+  "description": "The Acme design system chip, in a package whose peer dependencies are partly installed.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "module": "./src/index.ts",
+  "sideEffects": false,
+  "dependencies": {
+    "@acme/chip-core": "^1.2.0"
+  },
+  "repository": {
+    "url": "https://github.com/acme/design-system",
+    "directory": "packages/chip-react"
+  },
+  "peerDependencies": {
+    "react": "^18 || ^19",
+    "react-dom": "^17.0.0",
+    "@acme/tokens": "workspace:^",
+    "@acme/icons": "^4.0.0"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.0"
+  }
+}

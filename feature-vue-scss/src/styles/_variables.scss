@@ -1,0 +1,20 @@
+// The design system's tokens, in the form a Sass build consumes them.
+//
+// Referenced rather than read: nothing in the component's own analysis opens
+// this file, because a component's sources are the component's. What matters is
+// that `$space-2` in Callout.vue is a reference to a token defined somewhere,
+// which is the same thing `var(--space-2)` is.
+
+$space-1: 4px;
+$space-2: 8px;
+$space-3: 12px;
+
+$radius-md: 6px;
+
+$color-surface: #f6f7f9;
+$color-text: #1c1e21;
+$color-warning-surface: #fff6e5;
+$color-warning-text: #5c3b00;
+
+$font-size-sm: 0.875rem;
+$font-weight-bold: 600;

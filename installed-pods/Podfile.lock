@@ -1,0 +1,16 @@
+PODS:
+  - AcmeKit (2.1.0):
+    - AcmeKit/Core (= 2.1.0)
+  - AcmeKit/Charts (2.1.0)
+  - AcmeKit/Core (2.1.0)
+
+DEPENDENCIES:
+  - AcmeKit (~> 2.1)
+  - AcmeKit/Charts
+
+SPEC CHECKSUMS:
+  AcmeKit: 4f1e2c3b5a6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f
+
+PODFILE CHECKSUM: 9f8e7d6c5b4a39281706f5e4d3c2b1a09f8e7d6c
+
+COCOAPODS: 1.15.2

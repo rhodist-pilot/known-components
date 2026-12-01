@@ -1,0 +1,19 @@
+{
+  "name": "@fixture/feature-react-wrapper",
+  "version": "1.1.0",
+  "description": "The Acme design system badge, exported through a wrapper helper.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "module": "./src/index.ts",
+  "sideEffects": false,
+  "repository": {
+    "url": "https://github.com/acme/design-system",
+    "directory": "packages/badge-react"
+  },
+  "peerDependencies": {
+    "react": "^18 || ^19"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.0"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "@fixture/calibration-svelte4",
+  "version": "2.1.0",
+  "description": "The Acme design system button, for Svelte 4.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "module": "./src/index.ts",
+  "sideEffects": false,
+  "repository": {
+    "url": "https://github.com/acme/design-system",
+    "directory": "packages/button-svelte4"
+  },
+  "peerDependencies": {
+    "svelte": "^4.0.0"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.0"
+  }
+}

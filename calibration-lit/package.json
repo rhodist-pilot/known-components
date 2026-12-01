@@ -1,0 +1,23 @@
+{
+  "name": "@fixture/calibration-lit",
+  "version": "2.1.0",
+  "description": "The Acme design system button, for Lit.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "module": "./src/index.ts",
+  "customElements": "custom-elements.json",
+  "sideEffects": [
+    "./src/index.ts",
+    "./src/Button/Button.ts"
+  ],
+  "repository": {
+    "url": "https://github.com/acme/design-system",
+    "directory": "packages/button-lit"
+  },
+  "peerDependencies": {
+    "lit": "^3"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.0"
+  }
+}

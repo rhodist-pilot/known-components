@@ -1,0 +1,17 @@
+{
+  "name": "@fixture/scoring-layout-primitive",
+  "version": "2.0.0",
+  "description": "Layout primitives for the Acme design system.",
+  "type": "module",
+  "main": "./src/Stack.tsx",
+  "sideEffects": false,
+  "repository": {
+    "url": "https://github.com/acme/ui-components"
+  },
+  "peerDependencies": {
+    "react": "^18 || ^19"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.0"
+  }
+}

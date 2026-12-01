@@ -1,0 +1,19 @@
+{
+  "name": "@fixture/calibration-vue",
+  "version": "2.1.0",
+  "description": "The Acme design system button, for Vue.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "module": "./src/index.ts",
+  "sideEffects": false,
+  "repository": {
+    "url": "https://github.com/acme/design-system",
+    "directory": "packages/button-vue"
+  },
+  "peerDependencies": {
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.0"
+  }
+}

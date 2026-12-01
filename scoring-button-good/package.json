@@ -1,0 +1,22 @@
+{
+  "name": "@fixture/scoring-button-good",
+  "version": "3.2.0",
+  "description": "The Acme design system button.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "module": "./src/index.ts",
+  "sideEffects": false,
+  "repository": {
+    "url": "https://github.com/acme/ui-components",
+    "directory": "packages/button"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1"
+  },
+  "peerDependencies": {
+    "react": "^18 || ^19"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.0"
+  }
+}

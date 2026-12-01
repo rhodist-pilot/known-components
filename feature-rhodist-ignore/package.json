@@ -1,0 +1,19 @@
+{
+  "name": "@fixture/feature-rhodist-ignore",
+  "version": "1.0.0",
+  "description": "The Acme banner, beside two files that decline to be components.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "module": "./src/index.ts",
+  "sideEffects": false,
+  "repository": {
+    "url": "https://github.com/acme/design-system",
+    "directory": "packages/banner-vue"
+  },
+  "peerDependencies": {
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.0"
+  }
+}

@@ -1,0 +1,47 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2, 0.5rem);
+
+  background-color: var(--color-action-primary, #1d4ed8);
+  color: var(--color-text-inverse, #ffffff);
+  padding-inline-start: var(--space-3, 0.75rem);
+  padding-inline-end: var(--space-3, 0.75rem);
+  padding-top: var(--space-2, 0.5rem);
+  padding-bottom: var(--space-2, 0.5rem);
+
+  font-family: var(--font-family-body, system-ui);
+  font-size: var(--font-size-body, 0.875rem);
+  font-weight: var(--font-weight-medium, 500);
+  line-height: var(--line-height-body, 1.25);
+
+  border-radius: var(--radius-md, 6px);
+  border-width: var(--border-width-none, 0);
+  box-shadow: var(--elevation-1, 0 1px 2px rgb(0 0 0 / 0.06));
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: var(--motion-duration-fast, 120ms);
+}
+
+.secondary {
+  background-color: var(--color-surface-raised, #f3f4f6);
+  color: var(--color-text-primary, #111827);
+}
+
+.ghost {
+  background-color: var(--color-surface-transparent, rgb(0 0 0 / 0));
+  color: var(--color-text-primary, #111827);
+}
+
+.spinner {
+  inline-size: var(--size-icon-sm, 1rem);
+  block-size: var(--size-icon-sm, 1rem);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button {
+    transition: none;
+  }
+}

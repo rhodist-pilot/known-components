@@ -1,0 +1,18 @@
+{
+  "name": "@fixture/installed-storefront",
+  "version": "2.1.0",
+  "description": "A product surface that writes some components and installs others.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "repository": {
+    "url": "https://github.com/acme/storefront"
+  },
+  "dependencies": {
+    "@vendor/chart-kit": "^3.0.0",
+    "@vendor/ui-kit": "^1.4.0",
+    "clsx": "^2.1.1"
+  },
+  "peerDependencies": {
+    "react": "^18 || ^19"
+  }
+}

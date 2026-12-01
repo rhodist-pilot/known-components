@@ -1,0 +1,19 @@
+platform :ios, '16.0'
+
+target 'Storefront' do
+  use_frameworks!
+
+  # The design system, installed rather than written.
+  pod 'AcmeKit', '~> 2.1'
+
+  # A pod with a subspec, which installs into its parent's directory.
+  pod 'AcmeKit/Charts'
+
+  # Disabled last year. Not a dependency now, and reading it as one would
+  # report a component the project does not have.
+  # pod 'LegacyKit', '~> 0.9'
+
+  target 'StorefrontTests' do
+    inherit! :search_paths
+  end
+end

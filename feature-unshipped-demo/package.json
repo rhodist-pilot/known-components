@@ -1,0 +1,19 @@
+{
+  "name": "@fixture/feature-unshipped-demo",
+  "version": "1.0.0",
+  "description": "The Acme tag, with its demos kept in the component's own directory.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "module": "./src/index.ts",
+  "sideEffects": false,
+  "repository": {
+    "url": "https://github.com/acme/design-system",
+    "directory": "packages/tag-react"
+  },
+  "peerDependencies": {
+    "react": "^18 || ^19"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.0"
+  }
+}

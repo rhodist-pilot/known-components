@@ -1,0 +1,21 @@
+{
+  "name": "@fixture/feature-react-composition",
+  "version": "1.0.0",
+  "description": "A dialog built out of a sibling, an installed package and a component in its own file.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "module": "./src/index.ts",
+  "sideEffects": false,
+  "repository": {
+    "url": "https://github.com/acme/design-system",
+    "directory": "packages/dialog-react"
+  },
+  "peerDependencies": {
+    "react": "^18 || ^19"
+  },
+  "dependencies": {
+    "@acme/overlay": "^2.1.0",
+    "@acme/primitive": "^1.0.0",
+    "@acme/layout": "^1.0.0"
+  }
+}

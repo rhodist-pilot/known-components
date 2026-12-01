@@ -1,0 +1,20 @@
+{
+  "name": "@fixture/feature-angular-host",
+  "version": "1.3.0",
+  "description": "The Acme design system toggle, for Angular.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "module": "./src/index.ts",
+  "sideEffects": false,
+  "repository": {
+    "url": "https://github.com/acme/design-system",
+    "directory": "packages/toggle-angular"
+  },
+  "peerDependencies": {
+    "@angular/core": "^19.0.0",
+    "@angular/common": "^19.0.0"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.0"
+  }
+}

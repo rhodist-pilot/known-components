@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The button's own children.
+
+  `<merge>` rather than a wrapping layout: the class already *is* a
+  `FrameLayout`, so a root element here would add a second one for nothing.
+-->
+<merge
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/acme_button_control"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:paddingStart="@dimen/space_3"
+        android:paddingEnd="@dimen/space_3"
+        android:paddingTop="@dimen/space_2"
+        android:paddingBottom="@dimen/space_2"
+        android:background="@color/color_action_primary"
+        android:textColor="@color/color_text_inverse"
+        android:textSize="@dimen/font_size_body"
+        android:textStyle="bold"
+        android:fontFamily="@font/font_family_body"
+        android:lineSpacingExtra="@dimen/line_height_body"
+        android:letterSpacing="0"
+        android:ellipsize="end"
+        android:maxLines="1"
+        app:cornerRadius="@dimen/radius_md"
+        app:strokeWidth="@dimen/border_width_none"
+        app:strokeColor="@color/color_action_primary"
+        app:elevation="@dimen/elevation_1"
+        app:iconTint="@color/color_text_inverse" />
+
+    <ProgressBar
+        android:id="@+id/acme_button_spinner"
+        android:layout_width="@dimen/size_icon_sm"
+        android:layout_height="@dimen/size_icon_sm"
+        android:layout_gravity="center"
+        android:importantForAccessibility="no"
+        android:visibility="gone" />
+
+    <ImageView
+        android:id="@+id/acme_button_icon"
+        android:layout_width="@dimen/size_icon_sm"
+        android:layout_height="@dimen/size_icon_sm"
+        android:layout_marginEnd="@dimen/space_2"
+        android:importantForAccessibility="no"
+        android:visibility="gone" />
+</merge>

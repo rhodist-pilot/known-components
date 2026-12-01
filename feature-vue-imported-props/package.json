@@ -1,0 +1,19 @@
+{
+  "name": "@fixture/feature-vue-imported-props",
+  "version": "1.1.0",
+  "description": "The Acme design system toast, whose props interface lives beside it.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "module": "./src/index.ts",
+  "sideEffects": false,
+  "repository": {
+    "url": "https://github.com/acme/design-system",
+    "directory": "packages/toast-vue"
+  },
+  "peerDependencies": {
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.0"
+  }
+}

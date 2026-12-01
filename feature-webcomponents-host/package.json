@@ -1,0 +1,20 @@
+{
+  "name": "@fixture/feature-webcomponents-host",
+  "version": "1.3.0",
+  "description": "The Acme design system toggle, as a custom element.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "module": "./src/index.ts",
+  "customElements": "custom-elements.json",
+  "sideEffects": [
+    "./src/index.ts",
+    "./src/Toggle/Toggle.ts"
+  ],
+  "repository": {
+    "url": "https://github.com/acme/design-system",
+    "directory": "packages/toggle-webcomponents"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.0"
+  }
+}

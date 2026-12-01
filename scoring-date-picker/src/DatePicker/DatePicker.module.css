@@ -1,0 +1,178 @@
+.root {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  gap: var(--space-1, 0.25rem);
+  font-family: var(--font-family-body, system-ui);
+}
+
+.label {
+  overflow-wrap: break-word;
+  text-overflow: ellipsis;
+  color: var(--color-text-secondary, #4a5261);
+  font-size: var(--font-size-sm, 0.875rem);
+  font-weight: var(--font-weight-medium, 500);
+  line-height: var(--line-height-tight, 1.25);
+}
+
+.input {
+  padding-block: var(--space-2, 0.5rem);
+  padding-inline: var(--space-3, 0.75rem);
+  border-width: var(--border-width-thin, 1px);
+  border-style: solid;
+  border-color: var(--color-border-default, #c8cdd6);
+  border-radius: var(--radius-md, 0.375rem);
+  background-color: var(--color-surface-default, #ffffff);
+  color: var(--color-text-primary, #16191d);
+  font-family: var(--font-family-body, system-ui);
+  font-size: var(--font-size-md, 1rem);
+}
+
+.input:focus-visible {
+  outline-width: var(--border-width-thick, 2px);
+  outline-style: solid;
+  outline-color: var(--color-border-focus, #2f5fd0);
+}
+
+.trigger {
+  position: absolute;
+  inset-block-start: var(--space-6, 1.5rem);
+  inset-inline-end: var(--space-1, 0.25rem);
+  padding: var(--space-1, 0.25rem);
+  border-width: var(--border-width-none, 0);
+  border-style: solid;
+  border-radius: var(--radius-sm, 0.25rem);
+  background-color: var(--color-surface-subtle, #f3f5f8);
+  color: var(--color-text-primary, #16191d);
+}
+
+.dialog {
+  position: absolute;
+  inset-block-start: 100%;
+  inset-inline-start: 0;
+  z-index: 10;
+  margin-block-start: var(--space-1, 0.25rem);
+  padding: var(--space-3, 0.75rem);
+  border-width: var(--border-width-thin, 1px);
+  border-style: solid;
+  border-color: var(--color-border-default, #c8cdd6);
+  border-radius: var(--radius-lg, 0.5rem);
+  background-color: var(--color-surface-raised, #ffffff);
+  box-shadow: var(--shadow-md, 0 4px 12px rgb(0 0 0 / 12%));
+  transition: opacity var(--duration-fast, 120ms) var(--easing-standard, ease-out);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1, 0.25rem);
+  margin-block-end: var(--space-2, 0.5rem);
+}
+
+.month {
+  overflow-wrap: break-word;
+  text-overflow: ellipsis;
+  margin: 0;
+  color: var(--color-text-primary, #16191d);
+  font-size: var(--font-size-md, 1rem);
+  font-weight: var(--font-weight-semibold, 600);
+  line-height: var(--line-height-tight, 1.25);
+}
+
+.count {
+  overflow-wrap: break-word;
+  text-overflow: ellipsis;
+  margin: 0;
+  color: var(--color-text-secondary, #4a5261);
+  font-size: var(--font-size-sm, 0.875rem);
+}
+
+.status {
+  overflow-wrap: break-word;
+  text-overflow: ellipsis;
+  margin-block: var(--space-2, 0.5rem);
+  color: var(--color-text-secondary, #4a5261);
+  font-size: var(--font-size-sm, 0.875rem);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: var(--space-1, 0.25rem);
+}
+
+.day {
+  overflow-wrap: break-word;
+  text-overflow: ellipsis;
+  padding: var(--space-2, 0.5rem);
+  border-width: var(--border-width-none, 0);
+  border-style: solid;
+  border-radius: var(--radius-sm, 0.25rem);
+  background-color: var(--color-surface-default, #ffffff);
+  color: var(--color-text-primary, #16191d);
+  font-family: var(--font-family-body, system-ui);
+  font-size: var(--font-size-sm, 0.875rem);
+  transition: background-color var(--duration-fast, 120ms) var(--easing-standard, ease-out);
+}
+
+.day:disabled {
+  color: var(--color-text-disabled, #9aa2ae);
+  background-color: var(--color-surface-subtle, #f3f5f8);
+}
+
+.day:focus-visible {
+  outline-width: var(--border-width-thick, 2px);
+  outline-style: solid;
+  outline-color: var(--color-border-focus, #2f5fd0);
+}
+
+.daySelected {
+  background-color: var(--color-action-primary, #2f5fd0);
+  color: var(--color-text-on-action, #ffffff);
+}
+
+.close {
+  overflow-wrap: break-word;
+  text-overflow: ellipsis;
+  margin-block-start: var(--space-3, 0.75rem);
+  padding-block: var(--space-1, 0.25rem);
+  padding-inline: var(--space-3, 0.75rem);
+  border-width: var(--border-width-thin, 1px);
+  border-style: solid;
+  border-color: var(--color-border-default, #c8cdd6);
+  border-radius: var(--radius-sm, 0.25rem);
+  background-color: var(--color-surface-default, #ffffff);
+  color: var(--color-text-primary, #16191d);
+  font-size: var(--font-size-sm, 0.875rem);
+}
+
+/* Motion is decoration here; a preference against it costs the user nothing. */
+@media (prefers-reduced-motion: reduce) {
+  .dialog,
+  .day {
+    transition: none;
+  }
+}
+
+.nav {
+  display: flex;
+  gap: var(--space-1, 0.25rem);
+}
+
+.step {
+  padding-block: var(--space-1, 0.25rem);
+  padding-inline: var(--space-2, 0.5rem);
+  border-width: var(--border-width-thin, 1px);
+  border-style: solid;
+  border-color: var(--color-border-default, #c8cdd6);
+  border-radius: var(--radius-sm, 0.25rem);
+  background-color: var(--color-surface-default, #ffffff);
+  color: var(--color-text-primary, #16191d);
+  font-size: var(--font-size-sm, 0.875rem);
+}
+
+.step:focus-visible {
+  outline-width: var(--border-width-thick, 2px);
+  outline-style: solid;
+  outline-color: var(--color-border-focus, #2f5fd0);
+}
